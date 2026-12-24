@@ -1,6 +1,6 @@
 cask "xmleditor" do
-  version "3.0.0"
-  sha256 "2b178eaca2340f07f799536193c72dc98bc4e88709e59acab6ff5d0c7151ef46"
+  version "3.0.1"
+  sha256 "82f663d4ad36b16c1721a17184c7052b4127fa7b3b2ea397104c7088844f1a78"
 
   url "https://github.com/lucatocco/XmlEditor/releases/download/v#{version}/XML.Editor-#{version}.dmg"
   name "XML Editor"
