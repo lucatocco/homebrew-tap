@@ -1,0 +1,16 @@
+name: Test macOS cask
+on: [push, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  install:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          set -euo pipefail
+          ruby -c Casks/xmleditor.rb
+          brew tap lucatocco/tap
+          brew install --cask lucatocco/tap/xmleditor
+          file '/Applications/XML Editor.app/Contents/MacOS/XML Editor' | grep arm64
+          brew uninstall --cask lucatocco/tap/xmleditor
